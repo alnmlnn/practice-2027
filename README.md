@@ -27,4 +27,3 @@
 
 Репозиторий: https://github.com/alnmlnn/practice-2027
 
-Курс в Moodle: https://moodle.herzen.spb.ru/course/view.php?id=6035
